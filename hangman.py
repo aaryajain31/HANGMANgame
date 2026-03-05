@@ -6,7 +6,7 @@ stages = [
 |    0
 |  --|--
 |    |
-|  -- --
+|  -- -- 
 |
 """,
 """
@@ -117,4 +117,5 @@ while not game_over:
         print("******************You Win**********************")
 
     print(stages[lives])
+
 
