@@ -1,5 +1,5 @@
 import random
-
+  
 stages = [
 """
 +------
@@ -117,3 +117,4 @@ while not game_over:
         print("******************You Win**********************")
 
     print(stages[lives])
+
