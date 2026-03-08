@@ -119,3 +119,4 @@ while not game_over:
     print(stages[lives])
 
 
+
